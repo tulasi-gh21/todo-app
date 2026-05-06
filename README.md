@@ -53,4 +53,4 @@ Through this project, I improved my understanding of:
 ---
 
 ## 👨‍💻 Author
-Your Name
+Tulasi Gowdru Halesh
